@@ -49,8 +49,8 @@ Correlation of these artifacts supported the conclusion that unauthorized data a
 
 ## Project Deliverables
 
-- [Forensic Investigation Report](reports/DF_Final_Timeline(Sheet1).csv)
-- [Incident Timeline](timeline/DF_Final_Timeline(Sheet1).csv)
+- [Forensic Investigation Report (PDF)](reports/CS%20473%20DF_%20Final%20Project.pdf)
+- [Incident Timeline (CSV)](timeline/DF_Final_Timeline%28Sheet1%29.csv)
 
 ## Skills Demonstrated
 
